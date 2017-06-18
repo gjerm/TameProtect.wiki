@@ -21,7 +21,7 @@ Here is the default configuration for the plugin.
       rightclick: "&7&oRight click an animal to apply command."
       unname: "&7&oAnimal name removed."
       untame: "&7&oAnimal un-tamed."
-      info1: "&7&n- &w -"
+      info1: "&8- &w -"
       info2: "&7Owner: &p"
       info3: "&7Members: &t"
 
@@ -47,6 +47,9 @@ This specifies what format the automatic names should be in. Parameters for this
 
 **command_timeout**  
 This specifies how long, in seconds, the player has from performing a command to right click the animal to perform it.
+
+**save_interval**  
+This specifies how often, in seconds, the protections will be saved to the database file. If you are unsure, the default value should work well.
 
 **message_prefix**  
 If specified, this will add any text you want to the messages that the plugin sends.
