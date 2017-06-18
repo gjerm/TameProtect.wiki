@@ -10,7 +10,7 @@
 |tameprotect.addmember.other|Ability to add members to any animal, regardless of ownership.|op|
 |tameprotect.removemember.other|Ability to remove members from any animal, regardless of ownership.|op|
 |tameprotect.setowner.other|Ability to change the owner of any animal, regardless of ownership.|op|
-|tameprotect.untame|Ability to remove ownership of any animal.|op|
-|tameprotect.unname|Ability to remove the name of any animal.|op|
+|tameprotect.untame.other|Ability to remove ownership of any animal.|op|
+|tameprotect.unname.other|Ability to remove the name of any animal.|op|
 |tameprotect.override|Ability to ride and damage any animal.|op|
 |tameprotect.reload|Ability to reload the plugin configuration on the fly.|op|
