@@ -53,7 +53,7 @@ This specifies how long, in seconds, the player has from performing a command to
 This specifies how often, in seconds, the protections will be saved to the database file. If you are unsure, the default value should work well.
 
 **message_prefix**  
-If specified, this will add any text you want to the messages that the plugin sends.
+If specified, this will add any text you want in front of the the messages that the plugin sends.
 
 ## Messages
 
