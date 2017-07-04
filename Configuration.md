@@ -7,6 +7,7 @@ Here is the default configuration for the plugin.
     auto_name: true
     default_name: "&p's &w"
     command_timeout: 5
+    save_interval: 60
     message_prefix: ""
     messages:
       ride: "&cYou are not allowed to ride this animal!"
