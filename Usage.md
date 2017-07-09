@@ -8,6 +8,7 @@ These animals will automatically be assigned to you when tamed in the normal van
 - Wolf
 - Ocelot
 - Llama
+- Parrot
 
 This animal will be given a name. This name will only be assigned either when the animal is tamed, or when the owner is changed. The name of any owned animal can be removed using `/tame unname`.
 
